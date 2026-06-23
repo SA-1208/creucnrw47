@@ -4,6 +4,7 @@ body {
     background-color: hsl(30, 54%, 90%);
     color: hsl(30, 10%, 34%);
     font-size: 16px;
+    margin: 0;
 }
 
 h1 {
@@ -109,3 +110,46 @@ ol li::marker {
 ul, ol {
     padding-left: 20px;
 }
+
+@media screen and (max-width: 480px) {
+
+    * {
+    outline: 1px solid red;
+    }
+
+
+    /* *{
+        box-sizing: border-box;
+    } */
+    
+    body {
+        background-color: white;
+        margin: 0;
+        width: 100vw;
+        height: auto;
+    }
+
+    .recipe-sheet {
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding: 0;
+    }
+
+    .image {
+        border-radius: 0px;
+        margin: 0;
+        display: inline-block;
+       
+    }
+
+    img {
+        border-radius: 0px;
+        max-width: 100%;
+        height: auto;
+    }
+
+ 
+}
+
+
